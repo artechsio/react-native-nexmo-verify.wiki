@@ -1,1 +1,1 @@
-`nam install react-native-nexmo-verify --save`
+`npm install react-native-nexmo-verify --save`
